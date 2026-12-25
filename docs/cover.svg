@@ -1,0 +1,28 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 256" width="1200" height="256" role="img" aria-label="IMG Color">
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.2"/><circle cx="9" cy="9" r="2.2"/>
+    </pattern>
+    <path id="o" fill-rule="evenodd" d="M18 0H93L111 18V124L93 142H18L0 124V18ZM36 31V111H75V31Z"/>
+    <g id="logo">
+      <path d="M0 0H40V142H0ZM54 142V0H97L123 63L149 0H192V142H156V66L133 119H113L90 66V142ZM223 0H304L321 17V49H284V31H243V111H284V89H263V60H321V142H223L206 125V17Z"/>
+      <path d="M391 0H469L486 17V56H449V32H411V110H449V86H486V125L469 142H391L374 125V17Z"/>
+      <use xlink:href="#o" x="498"/>
+      <path d="M622 0H660V109H713V142H622Z"/>
+      <use xlink:href="#o" x="723"/>
+      <path fill-rule="evenodd" d="M847 0H943L961 18V74L943 91L970 142H927L904 96H884V142H847ZM884 31V65H923V31Z"/>
+    </g>
+    <clipPath id="color"><path d="M366 -10H990V160H331Z"/></clipPath>
+  </defs>
+  <path fill="#14121c" d="M0 0H1200V256H0Z"/>
+  <path fill="#ff477e" d="M0 0H298L0 103ZM1200 138V256H850Z"/>
+  <path fill="#36e2ec" d="M0 150L0 256H314ZM1200 0H926L1200 93Z"/>
+  <path fill="url(#dots)" d="M0 0H320V256H0ZM870 0H1200V256H870Z"/>
+  <path fill="#fff7e7" d="M0 115L243 76 0 127ZM0 142L190 134 0 147ZM1200 105L985 118 1200 99ZM1200 130L973 178 1200 142Z"/>
+  <g transform="translate(128 53) skewX(-10)">
+    <use xlink:href="#logo" stroke="#14121c" stroke-width="20"/>
+    <use xlink:href="#logo" fill="#ff477e" x="7" y="9"/>
+    <use xlink:href="#logo" fill="#fff7e7" stroke="#14121c" stroke-width="4"/>
+    <use xlink:href="#logo" fill="#ffdf42" stroke="#14121c" stroke-width="4" clip-path="url(#color)"/>
+  </g>
+</svg>
